@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "usesRHAPI": true,
+  "capabilities": [
+    {
+      "id": "grok-4.6",
+      "kind": "llm",
+      "model": "xai/grok-4.6",
+      "output": "text",
+      "route": "/api/llm/chat",
+      "billing": "wallet",
+      "trigger": "user_action"
+    },
+    {
+      "id": "nano-banana-pro",
+      "kind": "aigc",
+      "model": "rhart-image-n-pro/text-to-image",
+      "output": "image",
+      "route": "/api/aigc/submit",
+      "billing": "wallet",
+      "trigger": "user_action"
+    },
+    {
+      "id": "grok-4.3",
+      "kind": "llm",
+      "model": "xai/grok-4.3",
+      "output": "text",
+      "route": "/api/llm/chat",
+      "billing": "wallet",
+      "trigger": "user_action"
+    }
+  ],
+  "generatedBy": "rh-pb-hooks",
+  "generatedAt": "2026-08-15T07:30:03.447684+00:00"
+}

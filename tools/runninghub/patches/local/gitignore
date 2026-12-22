@@ -1,0 +1,15 @@
+# 敏感：API Key 明文，禁止提交
+.api-key
+*.key
+.env
+
+# 注：.site 只是站点标识（ai/cn），不含秘密，不要忽略
+
+# Python
+__pycache__/
+*.py[cod]
+
+# 生成产物
+/output/
+*.log
+*.tmp
